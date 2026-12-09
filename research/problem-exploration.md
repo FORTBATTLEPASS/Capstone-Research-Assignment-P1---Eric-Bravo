@@ -1,11 +1,11 @@
-  Problem 1: School Recycling Confusion 
+  Problem 1: Pet feeder Automatic 
 
--Students sometimes have difficulty knowing which trash or recycling bin to use when throwing away items at school. This can cause recyclable materials to end up in regular trash bins and non-recyclable items to be placed in recycling bins.
+-Pet owners sometimes have difficulty maintaining consistent feeding schedules for their pets because of school, work, busy schedules, or unexpected events. This can cause pets to be fed later than planned or miss their usual feeding times.
 
-  Problem 2: Lost or Misplaced Personal Belongings
+  Problem 2: Bridge that opens up for large vessels. 
+  
+-Bridges that cross waterways can block the path of large ships and vessels. Some bridges need to open to allow these vessels to pass, temporarily stopping vehicle traffic. This can cause traffic delays, waiting times, and scheduling difficulties for drivers and vessels.
 
--Students frequently misplace personal belongings such as pencils, chargers, water bottles, and notebooks at school. Finding these items can take time, interrupt school activities, and sometimes result in permanently lost belongings.
+ Problem 3: Robot that collects items and puts them in specific places.
 
- Problem 3: Recycling School Cans and Bottles for Automotive Manufacturing
-
--Schools generate large amounts of recyclable aluminum cans and plastic bottles, but these materials are not always collected or sorted properly. Some recyclable materials may end up in regular trash instead of entering recycling programs. This creates an opportunity to investigate how schools could improve collection and sorting so the materials can enter recycling supply chains and potentially be reused in manufacturing automotive parts.
+-People who work in places with many different items often have to spend time picking up, sorting, and moving objects to their correct locations. Doing this manually can take time, become repetitive, and lead to items being misplaced. This creates an opportunity to investigate how automated item-sorting systems could improve organization and efficiency.
