@@ -1,6 +1,6 @@
 # Capstone-Research-Assignment-P1---Eric-Bravo
 EDD Problem Discovery
-## Research Portfolio
+## Research 
 
 1. [Research Log](research/research-log.md)
 
