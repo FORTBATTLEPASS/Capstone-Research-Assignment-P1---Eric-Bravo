@@ -1,1 +1,7 @@
-We are doing 3 approaches for the assignment and coming up with different ideas for a solution to solve problems. 
+We are doing 3 approaches for the assignment and coming up with different ideas for a solution to solve problems. This document examines existing methods and technologies related to my three capstone investigations. The purpose is to understand how current approaches work, what they do well, and what limitations or challenges may still exist.
+
+-Existing pet feeders provide different levels of feeding control. Gravity feeders provide convenient access to food, programmable feeders control meal schedules, and microchip feeders control which pet can access food. Further investigation could examine how feeding accuracy, food availability, and reliable operation affect pet owners.
+
+-Existing movable bridges solve the problem of allowing road traffic and marine traffic to share waterways. Bascule bridges rotate upward, vertical lift bridges move upward while remaining horizontal, and swing bridges rotate horizontally. Further investigation could examine vessel clearance, bridge operation, transportation delays, and mechanical reliability.
+
+-Existing pick-and-place robots use different mechanical structures to move objects. Cartesian robots use linear movement, SCARA robots specialize in fast planar movement, and articulated arms provide more flexibility through rotating joints. Further investigation could examine placement accuracy, object recognition, handling different object sizes, and reliable operation.
